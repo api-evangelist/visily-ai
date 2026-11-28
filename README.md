@@ -1,4 +1,4 @@
-# Visily
+# visily-ai
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Visily is an AI‑powered design platform that helps product teams create UI mockups, wireframes, and prototypes quickly. Leveraging machine‑learning, Visily generates design suggestions, automates repetitive tasks, and enables collaboration across designers and developers. The service is offered as a SaaS solution accessible via its web application at app.visily.ai, as confirmed by the company’s own landing page.
+visily-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
 
-**Areas:** AI · Design · SaaS · Prototyping · Collaboration
+**Areas:** Company
 
-## Visily on APIs.io
+## visily-ai on APIs.io
 
-Everything profiled for Visily is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/visily-ai/](https://apis.io/providers/visily-ai/)** — or go straight to one of the APIs or properties below.
+Everything profiled for visily-ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/visily-ai/](https://apis.io/providers/visily-ai/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Visily Domain Security](https://apis.io/security/visily-ai/visily-ai-domain-security/)
+- [visily-ai Domain Security](https://apis.io/security/visily-ai/visily-ai-domain-security/)
 
 ## Where to find this API
 
@@ -91,18 +91,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 4.8** — minimal · rubric 0.27.0 · scored 2026-11-28
+**Kin Score 2.3** — minimal · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 44.6 |
+| Discoverability | 26.8 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 4.8 |
 | Access clarity | 0.0 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 21.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -117,7 +117,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | yes |
+| Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -128,8 +128,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/visily-ai/](https://apis.io/providers/visily-ai/).
 
@@ -137,7 +141,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Visily: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for visily-ai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
